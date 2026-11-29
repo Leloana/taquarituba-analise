@@ -194,7 +194,33 @@ Nenhum convênio federal de 2009 a 2016 trata de galpão, tanques-rede ou hidrop
 
 **Hidroponia.** **[Relato, não verificado]** Moradores contam que o município recebeu uma estrutura completa de hidroponia. O programa estadual Hortalimento (Decreto 50.233/2005, Codeagro) repassa a prefeituras, por convênio, recursos para estufa hidropônica, mas **não foi localizado** registro de Taquarituba no programa.
 
-## 9. Leitura
+## 9. Os pregões de alimentos cumpriram as regras de divulgação e de preferência à pequena empresa?
+
+Verificação feita em 29/11/2026 nos três pregões grandes de alimentos da merenda. Fontes: dados e editais no PNCP (API `/compras/{ano}/{seq}` e `/arquivos`), Diário Oficial do Estado de SP e buscas no Diário Oficial do município e na Gazeta de S.Paulo. O site da Prefeitura e o Diário Oficial do município não abriram por acesso automatizado, então o que segue não esgota a checagem. Esta seção não é parecer jurídico.
+
+| PNCP | Pregão / processo | Objeto | Edital no PNCP | Fim das propostas | Dias úteis | Critério | Cota ou itens só para ME/EPP |
+|---|---|---|---|---|---:|---|---|
+| [5/2024](https://pncp.gov.br/app/editais/46634218000107/2024/5) | 005/2024, proc. 009/2024 | Perecíveis (inclui iogurte e queijo) | 08/02/2024 | 15/03/2024 | 24 | menor preço por lote | não |
+| [27/2024](https://pncp.gov.br/app/editais/46634218000107/2024/27) | 013/2024, proc. 022/2024 | Estocáveis (inclui leite em pó, 25 t) | 05/04/2024 | 03/05/2024 | 19 (10 após a retificação) | menor preço por lote | não |
+| [27/2026](https://pncp.gov.br/app/editais/46634218000107/2026/27) | 009/2026, proc. 040/2026 | Perecíveis (lote 7: mussarela e iogurtes, R$ 624 mil) | 24/03/2026 | 06/04/2026 | **8** | menor preço por lote | não |
+
+**[Fato] Prazo.** Para compra de bens pelo menor preço, a Lei 14.133/2021 (art. 55, I, a) exige pelo menos 8 dias úteis entre a divulgação do edital e o fim das propostas. Os três pregões cumprem o prazo. O de 2026 ficou exatamente no mínimo: 8 dias úteis, já descontada a Sexta-feira Santa de 03/04/2026. Se houve feriado municipal no período, o prazo ficou abaixo do mínimo **[cálculo]**.
+
+**[Fato] Divulgação.** A lei exige o edital completo no PNCP e, desde que o Congresso derrubou o veto ao art. 54, § 1º, também o extrato no Diário Oficial e em jornal diário de grande circulação.
+- Os três editais estão no PNCP.
+- O pregão 013/2024 (estocáveis) foi retificado. O aviso da retificação saiu no Diário Oficial do Estado de 18/04/2024 (Caderno Municípios), com o edital novo disponível a partir de 18/04/2024. Mas o **edital retificado não foi publicado no PNCP**, que tem só o edital original de 05/04/2024. O art. 55, § 1º, manda divulgar as modificações do edital "na mesma forma" da divulgação inicial.
+- Em outros pregões de 2024 a 2026, a Prefeitura publicou os avisos no Diário Oficial do município, no do Estado e na Gazeta de S.Paulo, jornal da capital. **Não localizado:** o extrato dos pregões 005/2024 e 009/2026 no Diário Oficial do município e em jornal.
+- **[Análise]** Mesmo cumprindo a lei, publicar num jornal da capital e num portal nacional quase não alcança o produtor da cidade. É coerente com o relato da proprietária do Leite dos Anjos, que nunca soube dos pregões. A lei não obriga a convidar fornecedores locais, mas também não impede: a Prefeitura poderia avisá-los.
+
+**[Fato] Pequena empresa.** Os três editais são de "ampla concorrência", sem lote ou cota reservados a microempresas e empresas de pequeno porte (ME/EPP). Eles só aplicam o empate ficto, a preferência prevista quando a ME/EPP fica até 5% acima da melhor proposta. A Lei Complementar 123/2006 (art. 48) manda reservar para ME/EPP os itens de até R$ 80 mil e, na compra de bens divisíveis, uma cota de até 25%. Permite ainda dar prioridade a empresas locais e regionais. Só dispensa isso nos casos do art. 49, por exemplo quando não há pelo menos três ME/EPP competitivas na região ou quando a reserva é desvantajosa. **Os editais não trazem justificativa com base no art. 49.**
+- Por que os itens foram juntados em lotes? O edital diz que as empresas do ramo "se mostram mais interessadas" em grandes quantidades. Com isso, um laticínio que faz iogurte e queijo teria de disputar um lote de R$ 624 mil.
+- **[Análise]** Alimentos são bens divisíveis, e o Leite dos Anjos é empresa de pequeno porte. A falta de cota reservada e de justificativa é um ponto que o TCE-SP pode examinar. Se houve justificativa, ela deve estar no processo, e não no edital.
+
+**[Fato]** Em 2024 o vereador Virgílio Eugenio de Almeida pediu à Prefeitura cópia integral do pregão 005/2024 (Requerimento 35/2024, Câmara Municipal). Não localizei a resposta.
+
+**[Fato] O leite da merenda é em pó.** O maior item de leite é o leite em pó integral do pregão de estocáveis: 25 toneladas, R$ 854 mil estimados em 2024. Os laticínios frescos são mussarela e iogurte. Um laticínio local só entra nesses itens, a não ser que a Prefeitura passe a comprar leite fluido.
+
+## 10. Leitura
 
 1. **[Fato] Taquarituba nunca chegou ao mínimo da agricultura familiar.** Pelo FNDE, de 2011 a 2022 o melhor ano foi 2012 (12,4%); de 2020 a 2022 foi zero, enquanto o Brasil chegou a 45% em 2022. De 2023 a 2026, pelos pagamentos a cooperativas e associações, foram 23,9%, 0%, 0% e 4,4% (até outubro). Em nenhum ano com dado desde 2011 a regra do art. 14 da Lei 11.947/2009 foi cumprida, em três governos diferentes. Isso pode ser cobrado pelo Conselho de Alimentação Escolar (CAE) e é verificado na prestação de contas ao FNDE.
 2. **[Análise] Há produtor local, mas ele não chega à merenda.** São 346 estabelecimentos familiares e 95 produtores familiares de leite. Mesmo assim, os vencedores da chamada de 2026 vieram principalmente de Itararé e Itaporanga, onde a agricultura familiar é mais organizada em cooperativa e associação. A lei manda priorizar o produtor local, mas para isso ele precisa se apresentar com CAF e projeto de venda, sozinho ou em grupo.
@@ -203,11 +229,14 @@ Nenhum convênio federal de 2009 a 2016 trata de galpão, tanques-rede ou hidrop
 5. **[Fato]** O preparo da merenda está há um ano sem licitação concluída e agora roda com contrato emergencial.
 6. **[Análise]** Estruturas pensadas para o pequeno produtor (tanques-rede em 2010 e 2011, galpão de agronegócios) foram abandonadas ou tiveram destino incerto. Falta documentar o caso do galpão antes de qualquer conclusão.
 
-## 10. Para pedir pela LAI
+## 11. Para pedir pela LAI
 
 - Prestação de contas do PNAE ao FNDE (SIGPC) de 2023, 2024 e 2025, com o valor gasto em agricultura familiar e o percentual atingido.
 - De quem a Prefeitura comprou leite, iogurte, leite em pó e queijo para a merenda em 2024, 2025 e 2026, com notas de empenho.
 - Resultado e atas dos pregões 5/2024, 27/2024 e 27/2026 (laticínios e carnes) e do pregão 55/2025 (preparo da merenda).
+- Comprovantes de publicação dos avisos dos pregões 005/2024, 013/2024 (original e retificação) e 009/2026 no Diário Oficial do município e em jornal de grande circulação, com nome do jornal e data.
+- Justificativa, com base no art. 49 da LC 123/2006, para não reservar cota nem itens para ME/EPP nesses pregões. Estudo que embasou a compra por lote.
+- Resposta da Prefeitura ao Requerimento 35/2024 da Câmara (cópia do pregão 005/2024).
 - Chamadas públicas da agricultura familiar de 2019 a 2025, se houve, e por que não houve produtor de Taquarituba entre os vencedores em 2026.
 - Quantos estabelecimentos estão registrados no SIM/POA e quais produtos.
 - Pareceres do CAE (Conselho de Alimentação Escolar) sobre as contas do PNAE de 2023 a 2025.
