@@ -39,15 +39,21 @@ As compras [56/2024](https://pncp.gov.br/app/editais/46634218000107/2024/56), [8
 
 ## 3. Leite e laticínios da merenda
 
-**[Fato]** Nenhum item de leite ou iogurte destinado às escolas tem vencedor publicado no PNCP:
+**[Fato]** Na API de itens do PNCP, os itens de laticínios das escolas aparecem como "em andamento", sem vencedor. Mas as **atas de registro de preços** desses pregões estão publicadas no PNCP (consulta de 29/11/2026), e nelas aparece quem ganhou e por quanto. O lote de laticínios ficou com a **Jade AZ Comercial de Alimentos** (Franco da Rocha, SP) em 2024 e em 2026:
 
-| Processo | Itens | Quantidade | Situação no PNCP |
-|---|---|---|---|
-| 5/2024 (perecíveis escolas) | iogurte, iogurte integral, leite fermentado, iogurte zero lactose, queijo muçarela | 100 mil unidades de iogurte e leite fermentado; 2 t de queijo | em andamento, sem resultado |
-| 27/2024 (estocáveis escolas) | leite em pó integral, leite em pó sem lactose, leite longa vida sem lactose, leite de soja | 25 t de leite em pó | em andamento, sem resultado |
-| 27/2026 (perecíveis escolas) | iogurte parcialmente desnatado, sabor morango, natural e zero lactose; queijo muçarela | 71 mil unidades de iogurte; 2 t de queijo | em andamento, sem resultado |
+| Item | Ata 2024 (pregão 5/2024, assinada em 10/04/2024) | Ata 2026 (pregão 27/2026, assinada em 21/08/2026) |
+|---|---|---|
+| Queijo muçarela, 2 t | R$ 50,00/kg = R$ 100.000 (Italac) | R$ 73,00/kg = R$ 146.000 (Italac) |
+| Iogurte, 30 mil un. | R$ 4,20 = R$ 126.000 (Kinagurt) | iogurte líquido R$ 4,05 = R$ 121.500 (Kinagurt) |
+| Iogurte integral, 50 mil un. (2024) / iogurte desnatado banana e morango, 40 mil un. (2026) | R$ 3,70 = R$ 185.000 (Kinagurt) | R$ 6,10 e R$ 6,65 = R$ 255.000 (Kinagurt) |
+| Leite fermentado, 10 mil un. | R$ 2,80 = R$ 28.000 (Kinagurt) | — |
+| Iogurte zero lactose | 10 mil un. a R$ 3,90 = R$ 39.000 (Frutap) | 1 mil un. a R$ 6,98 = R$ 6.980 (Frutap) |
+| **Total do lote de laticínios** | **R$ 478.000** | **R$ 529.480** |
 
-Dos perecíveis de 2026 para as escolas, só o pão de queijo tem vencedor (Jade AZ, R$ 235 mil). Carnes de frango e suínas, alguns cortes bovinos e todos os laticínios continuam sem resultado.
+- **[Fato]** A ata é o teto registrado por 12 meses, e não o valor pago. A Prefeitura compra conforme a necessidade. Os pagamentos do TCE-SP saem por fornecedor e não por produto, então **não dá para saber quanto foi pago só em laticínios**.
+- **[Fato]** As atas completas: em 2024, a Jade AZ ficou com R$ 7,09 mi, quase todos os lotes de perecíveis, e a Casa de Carnes Filé do Boi (Taquarituba) com outro lote. Em 2026, a Jade AZ ficou com R$ 7,19 mi e a Filé do Boi com o lote 5 (carnes suínas, R$ 469,9 mil). Arquivos: [ata 2024](https://pncp.gov.br/pncp-api/v1/orgaos/46634218000107/compras/2024/5/atas/1/arquivos/2), [atas 2026](https://pncp.gov.br/pncp-api/v1/orgaos/46634218000107/compras/2026/27/atas/1/arquivos/1).
+- **[Cálculo]** De uma ata para a outra, o preço do quilo de muçarela subiu 46% (R$ 50 para R$ 73). O IPCA do período foi bem menor.
+- **[Fato]** Leite em pó: o pregão de estocáveis de 2024 (27/2024) previa 25 t de leite em pó integral, com R$ 854 mil estimados, mas **não tem ata nem resultado no PNCP**. Não se sabe quem forneceu nem por quanto.
 
 ## 4. Leite para as coordenadorias e o abrigo (não é merenda)
 
@@ -100,7 +106,7 @@ Fonte: API de transparência do TCE-SP (despesas por fornecedor); download por [
 
 Lista completa, com empenhado e liquidado, no CSV.
 
-- **[Fato] O PNCP mostra só parte das compras.** A Jade AZ recebeu R$ 3,0 mi em 2024 e R$ 2,5 mi em 2025, mas o pregão de perecíveis de 2024 (5/2024) não tem nenhum vencedor publicado no PNCP. As compras aconteceram; o resultado é que não foi publicado.
+- **[Fato] O PNCP mostra só parte das compras.** A Jade AZ recebeu R$ 3,0 mi em 2024 e R$ 2,5 mi em 2025. No pregão de perecíveis de 2024 (5/2024), o PNCP não mostra vencedor por item, mas tem a ata de registro de preços, que dá à Jade AZ R$ 7,09 mi (seção 3). Já o pregão de estocáveis de 2024 (27/2024) não tem resultado nem ata.
 - **[Fato]** O preparo da merenda é terceirizado desde 2019: Politori até 2021, União em 2021 e Star Nutri desde então. O pregão para um novo contrato (55/2025, R$ 4,87 mi) segue sem resultado, e em 16/11/2026 a Prefeitura contratou a Star Nutri **em caráter emergencial** por R$ 342.580,41 por um mês ([contrato 135/2026](https://pncp.gov.br/app/contratos/46634218000107/2026/135)).
 - **[Fato]** Jade AZ e NTB Comercial, que também recebeu em 2025, ficam em Franco da Rocha (SP) e têm sócios com o sobrenome Assunção (Receita Federal, via BrasilAPI). Vale conferir se disputaram os mesmos pregões.
 
@@ -224,8 +230,8 @@ Verificação feita em 29/11/2026 nos três pregões grandes de alimentos da mer
 
 1. **[Fato] Taquarituba nunca chegou ao mínimo da agricultura familiar.** Pelo FNDE, de 2011 a 2022 o melhor ano foi 2012 (12,4%); de 2020 a 2022 foi zero, enquanto o Brasil chegou a 45% em 2022. De 2023 a 2026, pelos pagamentos a cooperativas e associações, foram 23,9%, 0%, 0% e 4,4% (até outubro). Em nenhum ano com dado desde 2011 a regra do art. 14 da Lei 11.947/2009 foi cumprida, em três governos diferentes. Isso pode ser cobrado pelo Conselho de Alimentação Escolar (CAE) e é verificado na prestação de contas ao FNDE.
 2. **[Análise] Há produtor local, mas ele não chega à merenda.** São 346 estabelecimentos familiares e 95 produtores familiares de leite. Mesmo assim, os vencedores da chamada de 2026 vieram principalmente de Itararé e Itaporanga, onde a agricultura familiar é mais organizada em cooperativa e associação. A lei manda priorizar o produtor local, mas para isso ele precisa se apresentar com CAF e projeto de venda, sozinho ou em grupo.
-3. **[Análise] O leite é o caso mais claro.** Há laticínio no município desde 2001, o SIM existe desde 2022 e a produção de leite cresceu 7 vezes desde 2010. Mesmo assim, leite, iogurte e queijo da merenda ficaram fora da chamada da agricultura familiar de 2026 e foram para pregões que seguem sem vencedor publicado. Uma chamada pública de leite e derivados atenderia ao mesmo tempo a regra dos 45% e a economia da cidade. A proprietária do laticínio local confirma que não vende para a Prefeitura. A empresa já vende para o setor público, mas para o Estado (penitenciária), por licitação. Ou seja, tem capacidade de entrega, registro sanitário estadual (SISP) e experiência com compras públicas, mas diz que nunca soube dos pregões de laticínios da Prefeitura. Os editais estão no PNCP, então a publicação formal existiu. Só que um fornecedor local, que já disputa licitações do Estado, não chegou a saber deles. Isso sugere que a Prefeitura não divulga as compras entre os produtores da cidade, ou que essa divulgação não chega a eles. Um ponto de cautela: ela é empresa (Ltda). Na chamada da agricultura familiar, quem pode vender são produtores e grupos com CAF. Por isso, a Prefeitura compraria dela pelos pregões comuns, ou compraria leite dos produtores familiares que entregam ao laticínio, se eles se organizarem com CAF.
-4. **[Fato]** O pregão de perecíveis de 2024 (R$ 7,8 mi estimados) e o de estocáveis de 2024 (R$ 3,6 mi) não têm nenhum item com resultado no PNCP, e os de 2026 estão pela metade. Mas os pagamentos do TCE mostram que as compras foram feitas. É falha de publicação no PNCP, que a Lei 14.133/2021 torna obrigatória, já apontada na seção 2 de [contratacoes-pncp-2024-2026.md](contratacoes-pncp-2024-2026.md).
+3. **[Análise] O leite é o caso mais claro.** Há laticínio no município desde 2001, o SIM existe desde 2022 e a produção de leite cresceu 7 vezes desde 2010. Mesmo assim, leite, iogurte e queijo da merenda ficaram fora da chamada da agricultura familiar de 2026 e foram para os pregões de perecíveis por lote, ganhos pela Jade AZ, de Franco da Rocha, com iogurte Kinagurt e queijo Italac (seção 3). Uma chamada pública de leite e derivados atenderia ao mesmo tempo a regra dos 45% e a economia da cidade. A proprietária do laticínio local confirma que não vende para a Prefeitura. A empresa já vende para o setor público, mas para o Estado (penitenciária), por licitação. Ou seja, tem capacidade de entrega, registro sanitário estadual (SISP) e experiência com compras públicas, mas diz que nunca soube dos pregões de laticínios da Prefeitura. Os editais estão no PNCP, então a publicação formal existiu. Só que um fornecedor local, que já disputa licitações do Estado, não chegou a saber deles. Isso sugere que a Prefeitura não divulga as compras entre os produtores da cidade, ou que essa divulgação não chega a eles. Um ponto de cautela: ela é empresa (Ltda). Na chamada da agricultura familiar, quem pode vender são produtores e grupos com CAF. Por isso, a Prefeitura compraria dela pelos pregões comuns, ou compraria leite dos produtores familiares que entregam ao laticínio, se eles se organizarem com CAF.
+4. **[Fato]** Na API de itens do PNCP, o pregão de perecíveis de 2024 (R$ 7,8 mi estimados) não tem nenhum item com resultado, e o de 2026 está pela metade. Mesmo assim, os dois têm ata de registro de preços publicada. Já o de estocáveis de 2024 (R$ 3,6 mi) não tem resultado nem ata, mas os pagamentos do TCE mostram que as compras foram feitas. É falha de publicação no PNCP, que a Lei 14.133/2021 torna obrigatória, já apontada na seção 2 de [contratacoes-pncp-2024-2026.md](contratacoes-pncp-2024-2026.md).
 5. **[Fato]** O preparo da merenda está há um ano sem licitação concluída e agora roda com contrato emergencial.
 6. **[Análise]** Estruturas pensadas para o pequeno produtor (tanques-rede em 2010 e 2011, galpão de agronegócios) foram abandonadas ou tiveram destino incerto. Falta documentar o caso do galpão antes de qualquer conclusão.
 
