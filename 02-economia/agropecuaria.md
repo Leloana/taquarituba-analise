@@ -8,7 +8,7 @@ Dados levantados em 20/10/2026. Todos os números de produção são **oficiais*
 - IBGE, Pesquisa da Pecuária Municipal (PPM), tabelas 3939 (rebanhos) e 74 (produtos de origem animal), 2002 a 2025: https://sidra.ibge.gov.br/tabela/3939 e https://sidra.ibge.gov.br/tabela/74
 - IBGE, PIB dos Municípios (peso do agro no valor adicionado): https://sidra.ibge.gov.br/tabela/5938
 - MDIC Comex Stat (exportações): https://comexstat.mdic.gov.br
-- Dados: `dados/pam_lavouras_taquarituba.csv`, `dados/pam_comparativo_vizinhos_2025.csv`, `dados/ppm_pecuaria_taquarituba.csv`, `dados/exportacoes_taquarituba_2015_2025.csv`
+- Dados: `dados/pam_lavouras_taquarituba.csv`, `dados/pam_comparativo_vizinhos_2025.csv`, `dados/ppm_pecuaria_taquarituba.csv`, `dados/exportacoes_taquarituba_2015_2025.csv`, `dados/censo_agro_2017_agricultura_familiar.csv` (agricultura familiar no Censo Agro 2017, gerado por `scripts/censo_agro_familiar.py`; análise em [merenda-fornecedores.md](../05-financas-publicas/merenda-fornecedores.md#7-a-agricultura-familiar-de-taquarituba-censo-agropecuário-2017))
 
 ## Peso no PIB
 
