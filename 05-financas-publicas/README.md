@@ -40,6 +40,7 @@ Pesquisa feita em 20/10/2026. Série histórica de 2009 a 2026, com foco nos dad
 | [emendas-parlamentares.md](emendas-parlamentares.md) | Emendas federais (CGU) e estaduais (Governo SP/ALESP) |
 | [compras-sem-licitacao-e-precatorios.md](compras-sem-licitacao-e-precatorios.md) | Despesa por modalidade 2022 a 2025 (TCE), inexigibilidade, dispensa e acordo de precatórios |
 | [contratacoes-pncp-2024-2026.md](contratacoes-pncp-2024-2026.md) | Todas as contratações, contratos, atas e aditivos da Prefeitura no PNCP de 2024 a 2026 e as inconsistências encontradas (fracionamento, processos excluídos, show publicado depois do evento, prazos) |
+| [merenda-fornecedores.md](merenda-fornecedores.md) | Quem fornece verduras, frutas e leite para a merenda (itens e vencedores no PNCP, 2024 a 2026), agricultura familiar e laticínios sem resultado |
 | [dados/](dados/) | CSVs com todas as séries |
 
 ### CSVs em `dados/`
@@ -57,6 +58,7 @@ Pesquisa feita em 20/10/2026. Série histórica de 2009 a 2026, com foco nos dad
 - `emendas_estaduais_sp_taquarituba.csv`
 - `pncp_contratacoes_2024_2026.csv`, `pncp_contratos_2024_2026.csv`, `pncp_atas_2024_2026.csv`, `pncp_termos_aditivos_2024_2026.csv` (gerados por `scripts/pncp_contratos.py`)
 - `pncp_inconsistencias_2024_2026.csv` (alertas gerados por `scripts/pncp_inconsistencias.py`)
+- `pncp_alimentos_itens_2024_2026.csv` (itens e vencedores das compras de alimentos, gerado por `scripts/pncp_merenda.py`)
 
 ## Fontes principais
 
