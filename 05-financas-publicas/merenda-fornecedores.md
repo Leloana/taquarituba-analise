@@ -104,17 +104,38 @@ Lista completa, com empenhado e liquidado, no CSV.
 - **[Fato]** O preparo da merenda é terceirizado desde 2019: Politori até 2021, União em 2021 e Star Nutri desde então. O pregão para um novo contrato (55/2025, R$ 4,87 mi) segue sem resultado, e em 16/11/2026 a Prefeitura contratou a Star Nutri **em caráter emergencial** por R$ 342.580,41 por um mês ([contrato 135/2026](https://pncp.gov.br/app/contratos/46634218000107/2026/135)).
 - **[Fato]** Jade AZ e NTB Comercial, que também recebeu em 2025, ficam em Franco da Rocha (SP) e têm sócios com o sobrenome Assunção (Receita Federal, via BrasilAPI). Vale conferir se disputaram os mesmos pregões.
 
-**[Cálculo] Agricultura familiar x repasse do FNDE**
+**Agricultura familiar x repasse do FNDE**
+
+**[Fato] 2011 a 2022, dado oficial do FNDE.** O painel "Aquisição da Agricultura Familiar no PNAE" soma todas as compras declaradas pela Prefeitura, inclusive de agricultor pessoa física. Dados em [`dados/fnde_pnae_agricultura_familiar_2011_2022.csv`](dados/fnde_pnae_agricultura_familiar_2011_2022.csv).
+
+| Ano | Comprado da agricultura familiar (R$ mil, aprox.) | % do repasse | Mínimo legal |
+|---|---:|---:|---:|
+| 2011 | 0 | 0% | 30% |
+| 2012 | 53 | 12,4% | 30% |
+| 2013 | 24 | 5,1% | 30% |
+| 2014 | 14 | 2,9% | 30% |
+| 2015 | 12 | 2,3% | 30% |
+| 2016 | 0 | 0% | 30% |
+| 2017 | 6 | 1,0% | 30% |
+| 2018 | sem dado no painel | — | 30% |
+| 2019 | 5 | 1,0% | 30% |
+| 2020 | 0 | 0% | 30% |
+| 2021 | 0 | 0% | 30% |
+| 2022 | 0 | 0% | 30% |
+
+- **[Fato]** Para comparação, o painel mostra 45,15% para o Brasil em 2022 (todas as entidades executoras).
+- **[Fato]** Houve chamada pública da agricultura familiar em 2018 ([Chamada Pública 002/2018](https://www.taquarituba.sp.gov.br/public/admin/globalarq/licitacao/arquivo/ddecac1c5a8b460d73ccde30aba1f1df.pdf)), e em 2019 o então vereador Éder Miano Pereira pediu a "readequação dos contratos de aquisição de alimentos e gêneros alimentícios da agricultura familiar para alimentação escolar" ([Requerimento 25/2019](https://camarataquarituba.sp.gov.br/index1.php?pag=T0RVPU9UST1PRFk9T1dFPU9UST1PR009T1RVPU9XUT1PVGc9T1dVPQ%3D%3D&ano=2019&tp=3&codAutor=&numFom=&ementaForm=&subtipo=&pg=4)). Os contratos de 2019 somaram cerca de R$ 5 mil (1% do repasse), segundo o FNDE.
+
+**[Cálculo] 2023 a 2026, estimativa própria.** O FNDE ainda não publicou esses anos. A conta abaixo usa só pagamentos do TCE-SP a cooperativas e associações; compras de agricultor pessoa física não aparecem identificadas na API do TCE.
 
 | Ano | Repasse FNDE (R$) | Pago a cooperativa/associação da agricultura familiar (R$) | % | Mínimo legal |
 |---|---:|---:|---:|---:|
-| 2019 a 2022 | 2.230.792 | 0 | 0% | 30% |
 | 2023 | 934.839 | 223.041 | 23,9% | 30% |
 | 2024 | 950.919 | 0 | 0% | 30% |
 | 2025 | 943.056 | 0 | 0% | 30% |
 | 2026 (até out.) | 1.069.328 | 47.500 | 4,4% | 45% |
 
-Limite: a API do TCE não identifica agricultor pessoa física, então compras diretas de produtores individuais não entram na conta. Mesmo assim, só houve chamada pública da agricultura familiar no PNCP em 2026 (seção 2). Se executado por inteiro, o contrato de 2026 (R$ 519,6 mil) daria cerca de 39% do repasse anual estimado, ainda abaixo dos 45%. **[Cálculo]**
+Só houve chamada pública da agricultura familiar no PNCP em 2026 (seção 2). Se executado por inteiro, o contrato de 2026 (R$ 519,6 mil) daria cerca de 39% do repasse anual estimado, ainda abaixo dos 45%. **[Cálculo]**
 
 ## 7. A agricultura familiar de Taquarituba (Censo Agropecuário 2017)
 
@@ -133,17 +154,47 @@ Fonte: IBGE, SIDRA tabelas 6880, 6885 e 6912; download por [`scripts/censo_agro_
 - **[Fato]** Taquarituba tinha 346 estabelecimentos familiares e 636 pessoas trabalhando neles com laço de parentesco com o produtor. É o retrato mais próximo do **segurado especial** do INSS (quem trabalha na terra em regime de economia familiar), mas não é a mesma coisa. O número de segurados especiais do INSS por município **não foi localizado** em fonte aberta acessível.
 - **[Fato]** 95 estabelecimentos familiares produziam leite, e 81 deles vendiam leite cru.
 - **[Fato]** O município criou o Serviço de Inspeção Municipal, SIM ([Lei Complementar 313/2022](https://www.taquarituba.sp.gov.br/legislacao/lista/2022/categoria/12/leis-complementares/)), e publicou o regulamento do SIM/POA em 2024 ([Diário Oficial 1292](https://www.taquarituba.sp.gov.br/admin/globalarq/diario-eletronico/diario/2Aw33Rax22ZAAsTc.pdf)), ligado à Coordenadoria de Agricultura ou ao consórcio AMVAPA. **Não localizado:** quantos estabelecimentos estão registrados no SIM.
+- **[Fato]** Existe laticínio com sede no município: Leite dos Anjos (razão social Ariane de Almeida Ltda, CNPJ 04.386.068/0001-01), ativo desde 05/04/2001, CNAE 10.52-0-00 (fabricação de laticínios), empresa de pequeno porte, no bairro Lageado (Receita Federal, via BrasilAPI). O CNPJ não aparece entre os credores da Prefeitura no TCE-SP de 2019 a 2026 nem entre os vencedores no PNCP. **Não localizado:** tipo de inspeção sanitária (SIF, SISP ou SIM) e se o laticínio fornece para o Viva Leite (programa estadual, pago pelo Estado).
 - **Não localizado:** crédito do Pronaf por município (a API do Banco Central, SICOR, respondeu com erro em 29/11/2026) e número de CAF/DAP ativas (site do MDA fora do ar).
 
-## 8. Leitura
+## 8. Estruturas para a agricultura familiar: galpão, tanques-rede e hidroponia
 
-1. **[Análise] A Prefeitura está longe do mínimo da agricultura familiar.** De 2019 a 2025 houve compra de cooperativa ou associação familiar em um só ano (2023, 23,9% do repasse). Em 2026 o mínimo subiu para 45%, e até outubro foram pagos 4,4%. Se não houver compras de agricultores pessoa física fora do que aparece aqui, a regra do art. 14 da Lei 11.947/2009 não vem sendo cumprida. Isso pode ser cobrado pelo Conselho de Alimentação Escolar (CAE) e é verificado na prestação de contas ao FNDE.
-2. **[Análise] Há produtor local, mas ele não chega à merenda.** São 346 estabelecimentos familiares e 95 produtores familiares de leite. Mesmo assim, os vencedores da chamada de 2026 vieram de Itararé e Itaporanga, onde a agricultura familiar é mais organizada em cooperativa e associação. A lei manda priorizar o produtor local, mas para isso ele precisa se apresentar com CAF e projeto de venda, sozinho ou em grupo.
-3. **[Análise] O leite é o caso mais claro.** O SIM existe no papel desde 2022 e o leite cresceu 7 vezes desde 2010, mas leite e iogurte da merenda vão para pregão, que ganham atacadistas de fora. Uma chamada pública de laticínios com produtor ou laticínio local registrado no SIM atenderia ao mesmo tempo a regra dos 45% e a economia da cidade.
+**[Fato] Convênios federais.** Consulta ao Portal da Transparência (119 convênios federais com Taquarituba, em 29/11/2026). Os ligados à agropecuária:
+
+| Nº | Início | Órgão | Objeto | Valor (R$) |
+|---|---|---|---|---:|
+| 444439 | 31/12/2001 | Ministério da Agricultura | Estímulo à produção agropecuária | 50.000 |
+| 444808 | 31/12/2001 | Ministério da Agricultura | Estímulo à produção agropecuária / desenvolvimento rural | 200.000 |
+| 605810 | 21/12/2007 | Ministério do Desenvolvimento Agrário | Aquisição e instalação de tanques de resfriamento de leite | 40.740 |
+| 636698 | 24/11/2008 | Ministério da Agricultura | Patrulha mecanizada | 97.500 |
+| 754138 | 31/12/2010 | Ministério da Agricultura | Patrulha agrícola mecanizada e implementos | 97.500 |
+| 901845 | 31/12/2020 | Ministério da Agricultura | Equipamento de mecanização agrícola | 114.600 |
+| 908924 | 31/12/2020 | Ministério da Agricultura | Aquisição de equipamentos | 100.275 |
+
+Nenhum convênio federal de 2009 a 2016 trata de galpão, tanques-rede ou hidroponia. Se essas estruturas vieram de fora do município, vieram do Estado.
+
+**[Fato] Galpão de Agronegócios.**
+- O tornado de 22/09/2013 destruiu o "galpão de agronegócios" da Prefeitura, junto com a rodoviária e um centro esportivo ([Exame](https://exame.com/brasil/apos-tornado-taquarituba-ainda-pode-perder-industrias/); [Estado de Minas](https://www.em.com.br/app/noticia/nacional/2013/09/29/interna_nacional,454286/taquarituba-passa-por-mutirao-solidario-apos-tornado.shtml)). O Estado anunciou que custearia a reconstrução.
+- A Moção 47/2013, aprovada em 25/11/2013, credita ao prefeito Miderson Zanello Milléo a obtenção de R$ 230.000 do governo estadual para a reconstrução do Galpão de Agronegócios ([Câmara](https://camarataquarituba.sp.gov.br/index1.php?pag=T1RjPU9EZz1PVFU9T0dFPU9EWT1PR0k9T1RZPU9XST0%3D&idver=1&idleg=&tpBusca=mocao&palavraChave=&dataInicial=&dataFinal=&id_protocolo_dinamico=&pg=4)).
+- Hoje o Almoxarifado Municipal fica na Av. Dorival Dognani, 1.283, Distrito Industrial ([edital da Prefeitura](https://www.taquarituba.sp.gov.br/public/admin/globalarq/licitacao/arquivo/50f12382d176937458f7e87ffd6e9316.pdf)); a garagem e as coordenadorias de Obras e de Limpeza ficam no nº 1.087.
+- **[Relato, não verificado]** Moradores contam que o galpão veio de um programa do governo estadual destinado à agricultura familiar, com boxes para os produtores revenderem, e que hoje é usado como almoxarifado. **Não localizado:** o convênio estadual original (ano, programa, finalidade), a prova de que o galpão reconstruído é o prédio do almoxarifado e a data da mudança de uso. Se a finalidade do convênio era a agricultura familiar, a mudança de uso pode ser questionada junto ao TCE-SP e à Secretaria de Agricultura do Estado.
+
+**[Fato] Tanques-rede.**
+- Em maio de 2010, técnicos do Instituto GIA e do Ministério da Pesca e Aquicultura apresentaram na Câmara de Taquarituba, em assembleia do CONSAD Sudoeste Paulista, um projeto de piscicultura em tanques-rede na represa de Jurumirim ([CATI Regional Avaré](http://avarecati.blogspot.com/2010/05/)).
+- Um diagnóstico de campo feito de julho a outubro de 2011 (convênio MPA e Instituto GIA; monografia de Zootecnia da UFPR) registra que o projeto de tanques-rede promovido pela Prefeitura para a comunidade de pescadores da Ponte de Taquarituba foi **abandonado**: os tanques ficaram num braço de rio poluído, em local ruim para o manejo e longe da comunidade, com relato de muita mortandade de peixes ([monografia](https://gia.org.br/portal/wp-content/uploads/2019/12/MONO_SHERON_16.11.pdf)). **Não localizado:** origem do recurso, quantidade de tanques e destino atual.
+
+**Hidroponia.** **[Relato, não verificado]** Moradores contam que o município recebeu uma estrutura completa de hidroponia. O programa estadual Hortalimento (Decreto 50.233/2005, Codeagro) repassa a prefeituras, por convênio, recursos para estufa hidropônica, mas **não foi localizado** registro de Taquarituba no programa.
+
+## 9. Leitura
+
+1. **[Fato] Taquarituba nunca chegou ao mínimo da agricultura familiar.** Pelo FNDE, de 2011 a 2022 o melhor ano foi 2012 (12,4%); de 2020 a 2022 foi zero, enquanto o Brasil chegou a 45% em 2022. De 2023 a 2026, pelos pagamentos a cooperativas e associações, foram 23,9%, 0%, 0% e 4,4% (até outubro). Em nenhum ano com dado desde 2011 a regra do art. 14 da Lei 11.947/2009 foi cumprida, em três governos diferentes. Isso pode ser cobrado pelo Conselho de Alimentação Escolar (CAE) e é verificado na prestação de contas ao FNDE.
+2. **[Análise] Há produtor local, mas ele não chega à merenda.** São 346 estabelecimentos familiares e 95 produtores familiares de leite. Mesmo assim, os vencedores da chamada de 2026 vieram principalmente de Itararé e Itaporanga, onde a agricultura familiar é mais organizada em cooperativa e associação. A lei manda priorizar o produtor local, mas para isso ele precisa se apresentar com CAF e projeto de venda, sozinho ou em grupo.
+3. **[Análise] O leite é o caso mais claro.** Há laticínio no município desde 2001, o SIM existe desde 2022 e a produção de leite cresceu 7 vezes desde 2010. Mesmo assim, leite, iogurte e queijo da merenda ficaram fora da chamada da agricultura familiar de 2026 e foram para pregões que seguem sem vencedor publicado. Uma chamada pública de leite e derivados atenderia ao mesmo tempo a regra dos 45% e a economia da cidade.
 4. **[Fato]** O pregão de perecíveis de 2024 (R$ 7,8 mi estimados) e o de estocáveis de 2024 (R$ 3,6 mi) não têm nenhum item com resultado no PNCP, e os de 2026 estão pela metade. Mas os pagamentos do TCE mostram que as compras foram feitas. É falha de publicação no PNCP, que a Lei 14.133/2021 torna obrigatória, já apontada na seção 2 de [contratacoes-pncp-2024-2026.md](contratacoes-pncp-2024-2026.md).
 5. **[Fato]** O preparo da merenda está há um ano sem licitação concluída e agora roda com contrato emergencial.
+6. **[Análise]** Estruturas pensadas para o pequeno produtor (tanques-rede em 2010 e 2011, galpão de agronegócios) foram abandonadas ou tiveram destino incerto. Falta documentar o caso do galpão antes de qualquer conclusão.
 
-## 9. Para pedir pela LAI
+## 10. Para pedir pela LAI
 
 - Prestação de contas do PNAE ao FNDE (SIGPC) de 2023, 2024 e 2025, com o valor gasto em agricultura familiar e o percentual atingido.
 - De quem a Prefeitura comprou leite, iogurte, leite em pó e queijo para a merenda em 2024, 2025 e 2026, com notas de empenho.
@@ -151,3 +202,5 @@ Fonte: IBGE, SIDRA tabelas 6880, 6885 e 6912; download por [`scripts/censo_agro_
 - Chamadas públicas da agricultura familiar de 2019 a 2025, se houve, e por que não houve produtor de Taquarituba entre os vencedores em 2026.
 - Quantos estabelecimentos estão registrados no SIM/POA e quais produtos.
 - Pareceres do CAE (Conselho de Alimentação Escolar) sobre as contas do PNAE de 2023 a 2025.
+- Galpão de Agronegócios: convênio estadual original (ano, programa, valor e finalidade), convênio da reconstrução de 2013/2014 (R$ 230 mil), lei municipal que autorizou, endereço do prédio e desde quando é usado como almoxarifado.
+- Tanques-rede e estufa de hidroponia: origem do recurso, termo de recebimento, registro no patrimônio municipal e localização atual.
