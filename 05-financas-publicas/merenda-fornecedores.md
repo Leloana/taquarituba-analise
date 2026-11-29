@@ -35,7 +35,7 @@ As compras [56/2024](https://pncp.gov.br/app/editais/46634218000107/2024/56), [8
 - **[Fato]** Na ata 115/2026 ficaram 18 itens sem vencedor, entre eles tomate, banana nanica, maçã, repolho, ovo, melancia e mamão.
 - **[Fato]** Os contratos da agricultura familiar foram assinados em 29/07/2026 e valem até 29/07/2027. O valor dos contratos no PNCP (COAF R$ 466.748,90; pessoa física R$ 39.988,00) é um pouco diferente do homologado por item.
 
-**[Fato] 2024:** Geykson Emanoel Chicomini (CNPJ 21.974.669/0001-54) ganhou os 43 itens do pregão 23/2024 (R$ 1,96 mi) e também o contrato da dispensa 43/2024 (R$ 59,4 mil).
+**[Fato] 2024:** Geykson Emanoel Chicomini (CNPJ 21.974.669/0001-54, atacadista de hortifrúti com sede em Taquarituba desde 2015, segundo a Receita Federal via BrasilAPI) ganhou os 43 itens do pregão 23/2024 (R$ 1,96 mi) e também o contrato da dispensa 43/2024 (R$ 59,4 mil).
 
 ## 3. Leite e laticínios da merenda
 
@@ -89,7 +89,7 @@ Fonte: API de transparência do TCE-SP (despesas por fornecedor); download por [
 | Star Nutri Serviços (São Paulo) | preparo terceirizado | 267 | 3.218 | 3.421 | 3.274 | 3.625 | 2.561 | 16.366 |
 | Jade AZ Comercial de Alimentos (Franco da Rocha) | gêneros alimentícios | 173 | 1.846 | 2.527 | 3.042 | 2.540 | 3.004 | 13.132 |
 | W&C Alimentos (Estiva Gerbi) | hortifrúti | 935 | 2.263 | 1.477 | 946 | 2.516 | 1.247 | 9.384 |
-| Geykson Emanoel Chicomini | hortifrúti | 0 | 4 | 834 | 926 | 1.296 | 861 | 3.921 |
+| Geykson Emanoel Chicomini (Taquarituba) | hortifrúti | 0 | 4 | 834 | 926 | 1.296 | 861 | 3.921 |
 | J. M. C. Politori Alimentos (Taquarituba, baixada) | preparo terceirizado | 378 | 0 | 0 | 0 | 0 | 0 | 3.510 (2019-2021) |
 | União Alimentação (São Paulo) | preparo terceirizado | 1.824 | 0 | 0 | 0 | 0 | 0 | 1.824 |
 | Mega Doce Pão Supermercado | gêneros | 83 | 455 | 262 | 237 | 179 | 44 | 1.532 |
