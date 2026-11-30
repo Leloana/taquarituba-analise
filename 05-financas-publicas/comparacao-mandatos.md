@@ -52,6 +52,12 @@ Marcação: **[Fato]** dado oficial; **[Cálculo]** conta própria; **[Análise]
 
 - **[Análise]** A educação teve o maior ganho absoluto, R$ 22 mi a mais por ano em 2025 do que com o Bola. Boa parte vem do novo FUNDEB (Lei 14.113/2020), que vale desde 2021 e exige 70% para os profissionais da educação. Ou seja, não foi só escolha do prefeito.
 - **[Fato]** Cerca de R$ 3 mi do salto do urbanismo em 2022 são reclassificação contábil: folha e combustível da frota de obras saíram da Administração. O resto é real (máquinas, garagem, pavimentação). Ver [cultura-e-urbanismo-o-que-mudou.md](cultura-e-urbanismo-o-que-mudou.md).
+- **[Fato] O que é a "cultura" em cada período** (TCE-SP, empenhos; ver [cultura-e-urbanismo-o-que-mudou.md](cultura-e-urbanismo-o-que-mudou.md)):
+  - **Bola, 2019 e 2020:** só a folha da coordenadoria e o custeio dos prédios.
+  - **Éder, 2022 e 2023:** shows contratados sem licitação depois da pandemia e locação de palco e som.
+  - **Éder, 2024:** editais de fomento (Lei Paulo Gustavo e PNAB), reforma de fachada e aluguel de imóvel.
+  - **Éder, 2025:** de R$ 3,03 mi, R$ 1,93 mi foram "festividades". Desse valor, cerca de R$ 1,8 mi são shows contratados sem licitação, quase todos para a FACITA. O restante do ano foi folha (R$ 0,49 mi), outros custeios (R$ 0,48 mi) e energia (R$ 0,11 mi).
+  - **[Análise]** O salto de 2025 é a FACITA, mas a função não é só a festa. Por outro lado, a FACITA custou mais do que aparece na Cultura: a organizadora (Estrela Som, R$ 835,6 mil no PNCP) não aparece nesses empenhos.
 - **[Fato]** Áreas que só existem com Éder: segurança (Guarda, depois Polícia Municipal) e transporte (Tarifa Zero, R$ 1,3 a 1,4 mi por ano desde 2023).
 - **[Fato]** Em 2025 a Administração voltou a subir (+41% sobre a média do 1º mandato), e a Câmara também (+31%).
 - **[Análise]** A agricultura ficou praticamente parada nos três períodos, abaixo de R$ 1 mi por ano, num município cuja economia é agropecuária. Nisso Bola e Éder não diferem.
