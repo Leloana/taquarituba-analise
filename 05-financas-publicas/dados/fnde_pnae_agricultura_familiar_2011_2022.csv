@@ -1,0 +1,14 @@
+# Fonte: FNDE, painel Power BI "Aquisição da Agricultura Familiar no PNAE - 2011 a 2022" (dados preliminares, passíveis de revisão), filtro Entidade Executora = PREF MUN DE TAQUARITUBA, consultado em 29/11/2026. Link na página https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/pnae/consultas/pnae-dados-da-agricultura-familiar . O painel mostra o valor arredondado em milhares de reais; 2018 não aparece no filtro do município.
+ano,valor_aquisicao_af_mil_rs_aprox,percentual_do_repasse_fnde
+2011,0,0.00
+2012,53,12.42
+2013,24,5.09
+2014,14,2.93
+2015,12,2.27
+2016,0,0.00
+2017,6,1.01
+2018,,
+2019,5,0.98
+2020,0,0.00
+2021,0,0.00
+2022,0,0.00

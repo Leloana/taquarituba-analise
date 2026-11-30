@@ -1,0 +1,288 @@
+# Fonte: TCE-SP, API de transparência municipal (despesas por fornecedor), consultada em 29/11/2026. Só Prefeitura. Gerado por scripts/tce_merenda.py.
+fornecedor,cnpj,papel,ano,evento,valor_rs
+Nutriport Comercial,03612312000144,gêneros alimentícios,2021,Empenhado,12112.8
+Nutriport Comercial,03612312000144,gêneros alimentícios,2021,Valor Liquidado,12112.8
+Nutriport Comercial,03612312000144,gêneros alimentícios,2021,Valor Pago,12112.8
+Nutriport Comercial,03612312000144,gêneros alimentícios,2022,Empenhado,100031.16
+Nutriport Comercial,03612312000144,gêneros alimentícios,2022,Valor Liquidado,100031.16
+Nutriport Comercial,03612312000144,gêneros alimentícios,2022,Valor Pago,100031.16
+Nutriport Comercial,03612312000144,gêneros alimentícios,2023,Anulação,25.0
+Nutriport Comercial,03612312000144,gêneros alimentícios,2023,Empenhado,159854.18
+Nutriport Comercial,03612312000144,gêneros alimentícios,2023,Valor Liquidado,159829.18
+Nutriport Comercial,03612312000144,gêneros alimentícios,2023,Valor Pago,159829.18
+Nutriport Comercial,03612312000144,gêneros alimentícios,2024,Empenhado,58475.76
+Nutriport Comercial,03612312000144,gêneros alimentícios,2024,Valor Liquidado,58475.76
+Nutriport Comercial,03612312000144,gêneros alimentícios,2024,Valor Pago,58475.76
+Nutriport Comercial,03612312000144,gêneros alimentícios,2025,Empenhado,129100.16
+Nutriport Comercial,03612312000144,gêneros alimentícios,2025,Valor Liquidado,129100.16
+Nutriport Comercial,03612312000144,gêneros alimentícios,2025,Valor Pago,129100.16
+Nutriport Comercial,03612312000144,gêneros alimentícios,2026,Empenhado,71169.6
+Nutriport Comercial,03612312000144,gêneros alimentícios,2026,Valor Liquidado,71169.6
+Nutriport Comercial,03612312000144,gêneros alimentícios,2026,Valor Pago,71169.6
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2019,Anulação,26.7
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2019,Empenhado,9356.23
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2019,Valor Liquidado,9329.53
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2019,Valor Pago,9329.53
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2020,Anulação,265.0
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2020,Empenhado,115149.31
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2020,Valor Liquidado,114884.31
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2020,Valor Pago,113404.11
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2021,Anulação,4182.85
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2021,Empenhado,279878.07
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2021,Valor Liquidado,275695.22
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2021,Valor Pago,275695.22
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2022,Empenhado,50940.0
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2022,Valor Liquidado,50940.0
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2022,Valor Pago,50940.0
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2025,Empenhado,4327.98
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2025,Valor Liquidado,4327.98
+Gabriel e Gabriel Supermercado,05248275000162,gêneros alimentícios,2025,Valor Pago,4327.98
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2019,Anulação,2311.25
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2019,Empenhado,183218.92
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2019,Valor Liquidado,180664.22
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2019,Valor Pago,180664.22
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2020,Anulação,1664.79
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2020,Empenhado,93506.41
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2020,Valor Liquidado,91018.1
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2020,Valor Pago,90873.46
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2021,Anulação,1875.36
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2021,Empenhado,86041.66
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2021,Valor Liquidado,83141.2
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2021,Valor Pago,83141.2
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2022,Anulação,6678.81
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2022,Empenhado,541154.79
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2022,Valor Liquidado,454765.48
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2022,Valor Pago,454765.48
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2023,Anulação,9396.5
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2023,Empenhado,279416.87
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2023,Valor Liquidado,262491.14
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2023,Valor Pago,262491.14
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2024,Anulação,32900.99
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2024,Empenhado,269796.17
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2024,Valor Liquidado,236895.18
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2024,Valor Pago,236895.18
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2025,Anulação,18606.65
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2025,Empenhado,197791.9
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2025,Valor Liquidado,179185.25
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2025,Valor Pago,179185.25
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2026,Anulação,3806.8
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2026,Empenhado,128074.52
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2026,Valor Liquidado,75508.96
+Mega Doce Pão Supermercado,07866845000103,gêneros alimentícios,2026,Valor Pago,44236.48
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2019,Empenhado,180168.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2019,Valor Liquidado,180168.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2019,Valor Pago,180168.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2020,Anulação,28126.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2020,Empenhado,466074.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2020,Valor Liquidado,437948.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2020,Valor Pago,437948.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2021,Anulação,28375.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2021,Empenhado,159100.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2021,Valor Liquidado,130725.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2021,Valor Pago,130725.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2022,Empenhado,25200.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2022,Valor Liquidado,25200.0
+Nutricionale Comércio de Alimentos,08528442000117,gêneros alimentícios,2022,Valor Pago,25200.0
+W&C Alimentos,10362443000186,hortifrúti,2021,Empenhado,934828.7
+W&C Alimentos,10362443000186,hortifrúti,2021,Valor Liquidado,934828.7
+W&C Alimentos,10362443000186,hortifrúti,2021,Valor Pago,934828.7
+W&C Alimentos,10362443000186,hortifrúti,2022,Anulação,260218.69
+W&C Alimentos,10362443000186,hortifrúti,2022,Empenhado,2523083.04
+W&C Alimentos,10362443000186,hortifrúti,2022,Valor Liquidado,2262864.35
+W&C Alimentos,10362443000186,hortifrúti,2022,Valor Pago,2262864.35
+W&C Alimentos,10362443000186,hortifrúti,2023,Anulação,14542.5
+W&C Alimentos,10362443000186,hortifrúti,2023,Empenhado,1536449.7
+W&C Alimentos,10362443000186,hortifrúti,2023,Valor Liquidado,1476587.2
+W&C Alimentos,10362443000186,hortifrúti,2023,Valor Pago,1476587.2
+W&C Alimentos,10362443000186,hortifrúti,2024,Anulação,45320.0
+W&C Alimentos,10362443000186,hortifrúti,2024,Empenhado,991620.53
+W&C Alimentos,10362443000186,hortifrúti,2024,Valor Liquidado,946300.53
+W&C Alimentos,10362443000186,hortifrúti,2024,Valor Pago,946300.53
+W&C Alimentos,10362443000186,hortifrúti,2025,Empenhado,2515943.59
+W&C Alimentos,10362443000186,hortifrúti,2025,Valor Liquidado,2515943.59
+W&C Alimentos,10362443000186,hortifrúti,2025,Valor Pago,2515943.59
+W&C Alimentos,10362443000186,hortifrúti,2026,Empenhado,2649874.55
+W&C Alimentos,10362443000186,hortifrúti,2026,Valor Liquidado,1498722.69
+W&C Alimentos,10362443000186,hortifrúti,2026,Valor Pago,1247034.8
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2021,Empenhado,172524.43
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2021,Valor Liquidado,172524.37
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2021,Valor Pago,172524.37
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2022,Anulação,295981.27
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2022,Empenhado,2141738.22
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2022,Valor Liquidado,1845756.91
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2022,Valor Pago,1845756.91
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2023,Anulação,574702.04
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2023,Empenhado,3121957.08
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2023,Valor Liquidado,2526873.84
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2023,Valor Pago,2526873.84
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2024,Anulação,188031.53
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2024,Empenhado,3229789.99
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2024,Valor Liquidado,3041758.46
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2024,Valor Pago,3041758.46
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2025,Anulação,821206.24
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2025,Empenhado,3401521.43
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2025,Valor Liquidado,2580315.19
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2025,Valor Pago,2540305.19
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2026,Anulação,199507.99
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2026,Empenhado,4175119.55
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2026,Valor Liquidado,3566624.82
+Jade AZ Comercial de Alimentos,10670182000161,gêneros alimentícios,2026,Valor Pago,3004369.45
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2023,Anulação,7826.23
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2023,Empenhado,200569.8
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2023,Valor Liquidado,192743.57
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2023,Valor Pago,192743.57
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2026,Anulação,110063.77
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2026,Empenhado,304448.48
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2026,Valor Liquidado,44873.07
+COAF - Coop. de Agricultores Familiares de Itararé,11858978000105,agricultura familiar,2026,Valor Pago,44873.07
+NTB Comercial de Alimentos,13656358000119,gêneros alimentícios,2025,Empenhado,189222.0
+NTB Comercial de Alimentos,13656358000119,gêneros alimentícios,2025,Valor Liquidado,189222.0
+NTB Comercial de Alimentos,13656358000119,gêneros alimentícios,2025,Valor Pago,189222.0
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2019,Anulação,1926549.08
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2019,Empenhado,4537376.52
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2019,Valor Liquidado,2610827.44
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2019,Valor Pago,2610827.44
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2020,Anulação,3202266.28
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2020,Empenhado,3723102.99
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2020,Valor Liquidado,520836.71
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2020,Valor Pago,520836.71
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2021,Anulação,1125145.62
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2021,Empenhado,1503240.16
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2021,Valor Liquidado,378094.54
+J. M. C. Politori Alimentos,14728211000150,preparo da merenda (terceirizado),2021,Valor Pago,378094.54
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2021,Anulação,266721.09
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2021,Empenhado,533442.18
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2021,Valor Liquidado,266721.09
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2021,Valor Pago,266721.09
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2022,Anulação,46008.02
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2022,Empenhado,3263918.01
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2022,Valor Liquidado,3217909.99
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2022,Valor Pago,3217909.99
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2023,Empenhado,3421421.56
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2023,Valor Liquidado,3421421.56
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2023,Valor Pago,3421421.56
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2024,Anulação,892992.07
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2024,Empenhado,4167290.26
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2024,Valor Liquidado,3274298.19
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2024,Valor Pago,3274298.19
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2025,Anulação,0.01
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2025,Empenhado,3721789.41
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2025,Valor Liquidado,3721789.4
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2025,Valor Pago,3624538.44
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2026,Anulação,217294.0
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2026,Empenhado,4077301.06
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2026,Valor Liquidado,3172534.19
+Star Nutri Serviços,19891214000123,preparo da merenda (terceirizado),2026,Valor Pago,2561007.83
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2022,Anulação,96.67
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2022,Empenhado,4001.82
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2022,Valor Liquidado,3905.15
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2022,Valor Pago,3905.15
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2023,Anulação,163118.34
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2023,Empenhado,1022990.87
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2023,Valor Liquidado,834062.65
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2023,Valor Pago,834062.65
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2024,Anulação,58976.01
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2024,Empenhado,985203.62
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2024,Valor Liquidado,925888.59
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2024,Valor Pago,925888.59
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2025,Anulação,141293.11
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2025,Empenhado,1437064.66
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2025,Valor Liquidado,1295771.55
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2025,Valor Pago,1295771.55
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2026,Anulação,32940.94
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2026,Empenhado,920590.15
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2026,Valor Liquidado,864411.54
+Geykson Emanoel Chicomini,21974669000154,hortifrúti,2026,Valor Pago,861439.87
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2023,Anulação,870.88
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2023,Empenhado,28744.26
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2023,Valor Liquidado,27784.98
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2023,Valor Pago,27784.98
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2024,Anulação,8410.43
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2024,Empenhado,200133.46
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2024,Valor Liquidado,191723.03
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2024,Valor Pago,191723.03
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2025,Anulação,9869.24
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2025,Empenhado,289107.76
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2025,Valor Liquidado,279238.52
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2025,Valor Pago,279238.52
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2026,Anulação,14425.55
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2026,Empenhado,263715.1
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2026,Valor Liquidado,225079.24
+Casa de Carnes Filé do Boi,21993310000124,carnes e frios,2026,Valor Pago,218619.24
+União Alimentação e Serviços Terceirizados,22946881000170,preparo da merenda (terceirizado),2021,Anulação,1449845.09
+União Alimentação e Serviços Terceirizados,22946881000170,preparo da merenda (terceirizado),2021,Empenhado,3273862.98
+União Alimentação e Serviços Terceirizados,22946881000170,preparo da merenda (terceirizado),2021,Valor Liquidado,1824017.89
+União Alimentação e Serviços Terceirizados,22946881000170,preparo da merenda (terceirizado),2021,Valor Pago,1824017.89
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2019,Anulação,531.0
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2019,Empenhado,111861.65
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2019,Valor Liquidado,109846.25
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2019,Valor Pago,109846.25
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2020,Anulação,7567.65
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2020,Empenhado,39583.43
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2020,Valor Liquidado,32006.78
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2020,Valor Pago,27121.93
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2021,Empenhado,168357.66
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2021,Valor Liquidado,104586.51
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2021,Valor Pago,104586.51
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2022,Anulação,1874.66
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2022,Empenhado,225015.46
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2022,Valor Liquidado,223140.8
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2022,Valor Pago,223140.8
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2023,Anulação,2651.2
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2023,Empenhado,212203.97
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2023,Valor Liquidado,209552.77
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2023,Valor Pago,209552.77
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2024,Anulação,34292.85
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2024,Empenhado,248565.86
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2024,Valor Liquidado,214273.01
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2024,Valor Pago,214273.01
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2025,Anulação,110801.4
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2025,Empenhado,395602.37
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2025,Valor Liquidado,284800.97
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2025,Valor Pago,284800.97
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2026,Anulação,745.15
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2026,Empenhado,430041.3
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2026,Valor Liquidado,310830.35
+Graciela Assis da Silva,30252665000153,gêneros alimentícios,2026,Valor Pago,295163.75
+Assoc. dos Agricultores Familiares de Itaporanga,32942933000194,agricultura familiar,2023,Anulação,842.49
+Assoc. dos Agricultores Familiares de Itaporanga,32942933000194,agricultura familiar,2023,Empenhado,31140.0
+Assoc. dos Agricultores Familiares de Itaporanga,32942933000194,agricultura familiar,2023,Valor Liquidado,30297.51
+Assoc. dos Agricultores Familiares de Itaporanga,32942933000194,agricultura familiar,2023,Valor Pago,30297.51
+Assoc. dos Agricultores Familiares de Itaporanga,32942933000194,agricultura familiar,2026,Empenhado,12875.0
+Assoc. dos Agricultores Familiares de Itaporanga,32942933000194,agricultura familiar,2026,Valor Liquidado,2626.5
+Assoc. dos Agricultores Familiares de Itaporanga,32942933000194,agricultura familiar,2026,Valor Pago,2626.5
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2020,Empenhado,11569.28
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2020,Valor Liquidado,10776.51
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2020,Valor Pago,10520.57
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2021,Anulação,335.35
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2021,Empenhado,11860.73
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2021,Valor Liquidado,11525.38
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2021,Valor Pago,11525.38
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2022,Anulação,561.5
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2022,Empenhado,12405.07
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2022,Valor Liquidado,11843.57
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2022,Valor Pago,11843.57
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2023,Anulação,3445.47
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2023,Empenhado,23887.08
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2023,Valor Liquidado,17738.84
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2023,Valor Pago,17118.74
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2024,Anulação,1960.15
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2024,Empenhado,45158.05
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2024,Valor Liquidado,42826.17
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2024,Valor Pago,42826.17
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2025,Anulação,966.07
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2025,Empenhado,25818.54
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2025,Valor Liquidado,24852.47
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2025,Valor Pago,24852.47
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2026,Anulação,373.0
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2026,Empenhado,26169.57
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2026,Valor Liquidado,19949.21
+Da Roça Hortifruti (Taguaí),34506955000137,hortifrúti,2026,Valor Pago,18517.27
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2025,Anulação,1906.37
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2025,Empenhado,19822.16
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2025,Valor Liquidado,17588.1
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2025,Valor Pago,17588.1
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2026,Anulação,2441.44
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2026,Empenhado,44960.34
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2026,Valor Liquidado,36938.27
+Hortfort Atacado e Varejo,55267061000101,hortifrúti,2026,Valor Pago,36166.97

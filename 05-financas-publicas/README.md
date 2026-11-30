@@ -54,6 +54,7 @@ O parecer foi favorável, mas registrou problemas concretos de serviço público
 | [compras-sem-licitacao-e-precatorios.md](compras-sem-licitacao-e-precatorios.md) | Despesa por modalidade 2022 a 2025 (TCE), inexigibilidade, dispensa e acordo de precatórios |
 | [contratacoes-pncp-2024-2026.md](contratacoes-pncp-2024-2026.md) | Todas as contratações, contratos, atas e aditivos da Prefeitura no PNCP de 2024 a 2026 e as inconsistências encontradas (fracionamento, processos excluídos, show publicado depois do evento, prazos) |
 | [creditos-adicionais-cultura-facita.md](creditos-adicionais-cultura-facita.md) | Dotação inicial x final por função 2024 a 2026: de onde veio o dinheiro da FACITA |
+| [merenda-fornecedores.md](merenda-fornecedores.md) | Merenda escolar: quem fornece verduras, frutas e leite (PNCP), quem recebeu de fato (TCE-SP 2019 a 2026), repasse do FNDE/PNAE e % da agricultura familiar (FNDE 2011 a 2022 e estimativa 2023 a 2026), agricultura familiar local (Censo Agro 2017), galpão de agronegócios, tanques-rede e convênios federais da agropecuária |
 | [dados/](dados/) | CSVs com todas as séries |
 
 ### CSVs em `dados/`
@@ -71,6 +72,10 @@ O parecer foi favorável, mas registrou problemas concretos de serviço público
 - `emendas_estaduais_sp_taquarituba.csv`
 - `pncp_contratacoes_2024_2026.csv`, `pncp_contratos_2024_2026.csv`, `pncp_atas_2024_2026.csv`, `pncp_termos_aditivos_2024_2026.csv` (gerados por `scripts/pncp_contratos.py`)
 - `pncp_inconsistencias_2024_2026.csv` (alertas gerados por `scripts/pncp_inconsistencias.py`)
+- `pncp_alimentos_itens_2024_2026.csv` (itens e vencedores das compras de alimentos, gerado por `scripts/pncp_merenda.py`)
+- `fnde_pnae_agricultura_familiar_2011_2022.csv` (compras da agricultura familiar pelo PNAE, painel do FNDE)
+- `fnde_pnae_repasses.csv` (repasses do FNDE para alimentação escolar 2010 a 2026, gerado por `scripts/fnde_pnae.py`)
+- `tce_merenda_pagamentos_2019_2026.csv` (pagamentos aos fornecedores da merenda, gerado por `scripts/tce_merenda.py`)
 
 ## Fontes principais
 
