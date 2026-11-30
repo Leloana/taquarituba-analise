@@ -53,6 +53,7 @@ O parecer foi favorável, mas registrou problemas concretos de serviço público
 | [cultura-e-urbanismo-o-que-mudou.md](cultura-e-urbanismo-o-que-mudou.md) | O que fez Cultura e Urbanismo saltarem, empenho por empenho (base TCE-SP) |
 | [compras-sem-licitacao-e-precatorios.md](compras-sem-licitacao-e-precatorios.md) | Despesa por modalidade 2022 a 2025 (TCE), inexigibilidade, dispensa e acordo de precatórios |
 | [contratacoes-pncp-2024-2026.md](contratacoes-pncp-2024-2026.md) | Todas as contratações, contratos, atas e aditivos da Prefeitura no PNCP de 2024 a 2026 e as inconsistências encontradas (fracionamento, processos excluídos, show publicado depois do evento, prazos) |
+| [creditos-adicionais-cultura-facita.md](creditos-adicionais-cultura-facita.md) | Dotação inicial x final por função 2024 a 2026: de onde veio o dinheiro da FACITA |
 | [dados/](dados/) | CSVs com todas as séries |
 
 ### CSVs em `dados/`
