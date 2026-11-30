@@ -47,6 +47,7 @@ O parecer foi favorável, mas registrou problemas concretos de serviço público
 | [orcamento.md](orcamento.md) | LOAs 2011 a 2026, LDO 2026 e 2027, PPA 2026-2029, previsto x executado |
 | [receitas.md](receitas.md) | Receitas 2013 a 2025, receita própria x transferências, dependência |
 | [despesas.md](despesas.md) | Despesa por função e por natureza 2013 a 2025, saúde e educação, pessoal, investimento, dívida, resultado |
+| [comparacao-mandatos.md](comparacao-mandatos.md) | Bola (2017 a 2020) x Éder 1º mandato (2021 a 2024) x Éder 2º mandato (2025): receita, despesa por natureza e por área, contas do TCE, pessoal e dívida, em R$ de 2025 |
 | [contas-e-tce.md](contas-e-tce.md) | Pareceres do TCE-SP 2009 a 2024, IEG-M 2014 a 2024, apontamentos |
 | [emendas-parlamentares.md](emendas-parlamentares.md) | Emendas federais (CGU) e estaduais (Governo SP/ALESP) |
 | [gasto-real-por-area.md](gasto-real-por-area.md) | Gasto por área e investimentos 2013 a 2025 corrigidos pelo IPCA |
