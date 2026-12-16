@@ -133,9 +133,8 @@ Perguntas para lideranças e moradores (adaptar ao público):
 2. O que melhorou e o que piorou nos últimos anos?
 3. Quem a população procura quando tem um problema (vereador, Prefeitura, igreja, associação)?
 4. Já pediram alguma coisa à Prefeitura ou à Câmara? Foi atendido?
-5. Qual seria a solução para cada problema? Quem deveria fazer?
-6. Como o bairro tem sido atendido pela Prefeitura e pela Câmara?
-7. Pode participar de um próximo encontro? Indica outras pessoas?
+5. Como o bairro tem sido atendido pela Prefeitura e pela Câmara?
+6. Pode participar de um próximo encontro? Indica outras pessoas?
 
 Para levar aos encontros: o resumo de dados do bairro (seção 2), a lista de pedidos já feitos na Câmara (para mostrar o que se repete e não foi resolvido) e um formulário simples de cadastro com consentimento.
 
