@@ -6,7 +6,7 @@ Projeto nº 1 do PSOL Taquarituba. Aberto em 16/12/2026.
 
 **Próximo marco: sexta-feira, 08/01/2027.** Pauta principal da reunião: marcar as datas dos encontros com as lideranças e com a população desses três bairros, e organizar a análise de demandas, problemas e soluções.
 
-> **Aviso sobre dados pessoais (o repositório é público).** Aqui só entram pessoas com papel público (dirigente de associação, liderança citada em notícia ou site oficial, ocupante de cargo) e só contatos institucionais publicados, sempre com a fonte. Telefone ou WhatsApp pessoal, endereço de casa e a "visão política" de cada liderança ficam **fora do GitHub**: preencham numa cópia privada da planilha (por exemplo `dados/bairros_representantes_preenchido.csv`, que o `.gitignore` já ignora, ou uma planilha compartilhada só com o núcleo). Peça sempre autorização da pessoa antes de anotar contato pessoal.
+> **Aviso sobre dados pessoais (o repositório é público).** Aqui só entram pessoas com papel público (dirigente de associação, liderança citada em notícia ou site oficial, ocupante de cargo) e só contatos institucionais publicados, sempre com a fonte. Telefone ou WhatsApp pessoal, endereço de casa e a leitura política de cada liderança **não vão para o GitHub**: ficam guardados só na memória privada do projeto PSOL Taquarituba no Claude. Peça sempre autorização da pessoa antes de anotar contato pessoal.
 
 ---
 
@@ -14,7 +14,7 @@ Projeto nº 1 do PSOL Taquarituba. Aberto em 16/12/2026.
 
 A cidade não tem bairros oficiais no IBGE. O repositório já tinha uma divisão reconstruída a partir dos 76 setores censitários de 2022 e dos 33 bairros da base de CEP dos Correios (método em [../../03-bairros/README.md](../../03-bairros/README.md), ficha completa em [../../03-bairros/bairros.md](../../03-bairros/bairros.md)). Este projeto reaproveita essa lista: são **25 zonas com moradores** (20 urbanas ou núcleos, 5 rurais), que juntam os 33 bairros dos Correios.
 
-A planilha de trabalho é [dados/bairros_representantes.csv](dados/bairros_representantes.csv): uma linha por zona, com população e renda de 2022, prioridade (1 = foco inicial), entidades públicas já encontradas com fonte e colunas **em branco** para preencher em campo (liderança, papel público, contato institucional, fonte, demandas ouvidas, datas, status, responsável do partido).
+A planilha de trabalho é [dados/bairros_representantes.csv](dados/bairros_representantes.csv): uma linha por zona, com população e renda de 2022, prioridade (1 = foco inicial), entidades públicas já encontradas com fonte e colunas **em branco** para preencher em campo (liderança com papel público, contato institucional publicado, fonte, demandas do bairro, datas, status, responsável do partido).
 
 | # | Zona | Pop. 2022 | Renda média do responsável | Entidade já encontrada |
 |---|---|---|---|---|
@@ -108,7 +108,7 @@ Ordem sugerida para cada bairro:
 4. **Lideranças informais:** quem organiza abaixo-assinado, festa, mutirão, grupo de WhatsApp do bairro; comerciantes antigos.
 5. **Ex-candidatos a vereador do bairro** (lista em [../../04-politica/dados/vereadores_candidatos_1996_2024.csv](../../04-politica/dados/vereadores_candidatos_1996_2024.csv)).
 
-Para cada liderança, anotar na cópia privada da planilha: nome, papel, como chegou até ela, contato que ela autorizou, demandas que ela aponta, leitura política (com quem tem relação, como vê a Prefeitura e a Câmara, abertura para o partido).
+Para cada liderança, registrar na memória privada do projeto (não no GitHub): nome, papel, como chegou até ela, contato que ela autorizou, demandas que ela aponta, leitura política (com quem tem relação, como vê a Prefeitura e a Câmara, abertura para o partido).
 
 ---
 
@@ -117,7 +117,7 @@ Para cada liderança, anotar na cópia privada da planilha: nome, papel, como ch
 | Data | O quê |
 |---|---|
 | 16/12/2026 | Projeto aberto, lista de bairros e levantamento inicial feitos (este documento) |
-| até 07/01/2027 | Primeira ronda de identificação nos três bairros: visitar a sede da AMAB no São Roque, conversar com ESF, escolas e igrejas no Aleixos e na Santa Rita; preencher a planilha privada |
+| até 07/01/2027 | Primeira ronda de identificação nos três bairros: visitar a sede da AMAB no São Roque, conversar com ESF, escolas e igrejas no Aleixos e na Santa Rita; preencher a planilha (só dados públicos) e registrar o resto na memória privada |
 | **08/01/2027 (sexta)** | **Reunião principal:** marcar as datas dos encontros com as lideranças e com a população de cada bairro, definir local, horário, responsável e divulgação |
 | a definir na reunião | Encontro com lideranças: Aleixos |
 | a definir na reunião | Encontro com lideranças: Vila Santa Rita / CDHU |
