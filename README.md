@@ -1,5 +1,7 @@
 # Taquarituba (SP): análise geral do município
 
+[Portal da Transparência](https://psoltaquarituba.com.br/transparencia) · [Cidade em números](https://psoltaquarituba.com.br/transparencia/painel) · [Dados abertos](https://psoltaquarituba.com.br/transparencia/dados)
+
 Dossiê público montado em 20/10/2026 (educação atualizada em 12/11/2026) com dados abertos (IBGE, DATASUS, SEADE, Atlas Brasil, TSE, Siconfi/Tesouro, TCE-SP, CGU, Câmara e Prefeitura de Taquarituba) e imprensa regional. Código IBGE 3553807, sudoeste paulista, às margens da Represa de Jurumirim.
 
 Cada número nos arquivos detalhados traz fonte com URL e ano, e vem marcado como dado oficial, cálculo próprio ou inferência/análise. O que não foi encontrado está dito explicitamente em cada pasta. Pesquisa feita com apoio de IA (Claude), vale conferir na fonte antes de citar.
