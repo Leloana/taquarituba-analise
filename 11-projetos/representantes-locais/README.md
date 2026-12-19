@@ -2,11 +2,11 @@
 
 Projeto nº 1 do PSOL Taquarituba. Aberto em 16/12/2026.
 
-**Objetivo:** reconhecer todos os bairros de Taquarituba e quem são as lideranças de cada um, para se conectar com elas, entender as demandas de cada bairro e a visão política de quem representa os moradores. Começa por três bairros: **Aleixos, Vila Santa Rita de Cássia e Parque São Roque**.
+**Objetivo:** reconhecer todos os bairros de Taquarituba e quem são as lideranças de cada um, para se conectar com elas, entender as demandas de cada bairro e buscar soluções junto com a população. Começa por três bairros: **Aleixos, Vila Santa Rita de Cássia e Parque São Roque**.
 
 **Próximo marco: sexta-feira, 08/01/2027.** Pauta principal da reunião: marcar as datas dos encontros com as lideranças e com a população desses três bairros, e organizar a análise de demandas, problemas e soluções.
 
-> **Aviso sobre dados pessoais (o repositório é público).** Aqui só entram pessoas com papel público (dirigente de associação, liderança citada em notícia ou site oficial, ocupante de cargo) e só contatos institucionais publicados, sempre com a fonte. Telefone ou WhatsApp pessoal, endereço de casa e a leitura política de cada liderança **não vão para o GitHub**: ficam guardados só na memória privada do projeto PSOL Taquarituba no Claude. Peça sempre autorização da pessoa antes de anotar contato pessoal.
+> **Aviso sobre dados pessoais (o repositório é público).** Aqui só entram pessoas com papel público (dirigente de associação, liderança citada em notícia ou site oficial, ocupante de cargo) e só contatos institucionais publicados, sempre com a fonte. Telefone ou WhatsApp pessoal e endereço de casa **não vão para o GitHub**: ficam guardados só na memória privada do projeto PSOL Taquarituba no Claude. Peça sempre autorização da pessoa antes de anotar contato pessoal.
 
 ---
 
@@ -108,7 +108,7 @@ Ordem sugerida para cada bairro:
 4. **Lideranças informais:** quem organiza abaixo-assinado, festa, mutirão, grupo de WhatsApp do bairro; comerciantes antigos.
 5. **Ex-candidatos a vereador do bairro** (lista em [../../04-politica/dados/vereadores_candidatos_1996_2024.csv](../../04-politica/dados/vereadores_candidatos_1996_2024.csv)).
 
-Para cada liderança, registrar na memória privada do projeto (não no GitHub): nome, papel, como chegou até ela, contato que ela autorizou, demandas que ela aponta, leitura política (com quem tem relação, como vê a Prefeitura e a Câmara, abertura para o partido).
+Para cada liderança, registrar na memória privada do projeto (não no GitHub): nome, papel, como chegou até ela, contato que ela autorizou, demandas que ela aponta.
 
 ---
 
@@ -133,9 +133,8 @@ Perguntas para lideranças e moradores (adaptar ao público):
 2. O que melhorou e o que piorou nos últimos anos?
 3. Quem a população procura quando tem um problema (vereador, Prefeitura, igreja, associação)?
 4. Já pediram alguma coisa à Prefeitura ou à Câmara? Foi atendido?
-5. Qual seria a solução para cada problema? Quem deveria fazer?
-6. Como a liderança vê a gestão atual e a Câmara? O que espera de um partido de oposição?
-7. Pode participar de um próximo encontro? Indica outras pessoas?
+5. Como o bairro tem sido atendido pela Prefeitura e pela Câmara?
+6. Pode participar de um próximo encontro? Indica outras pessoas?
 
 Para levar aos encontros: o resumo de dados do bairro (seção 2), a lista de pedidos já feitos na Câmara (para mostrar o que se repete e não foi resolvido) e um formulário simples de cadastro com consentimento.
 
